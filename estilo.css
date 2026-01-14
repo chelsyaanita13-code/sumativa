@@ -1,0 +1,149 @@
+body {
+    margin: 0;
+    font-family: "Lucida Console", Arial, sans-serif;
+    background-color: #f4f4f4;
+}
+
+.cv {
+    width: 900px;
+    margin: 20px auto;
+    display: table;
+    background-color: #ffffff;
+}
+
+/* COLUNA ESQUERDA */
+.left {
+    width: 30%;
+    background-color: darkblue;
+    color: white;
+    display: table-cell;
+    vertical-align: top;
+    padding: 20px;
+}
+
+.photo {
+    width: 120px;
+    height: 120px;
+    background-color: #ffffff;
+    margin: 0 auto 20px auto;
+    text-align: center;
+    line-height: 120px;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.left h3 {
+    border-bottom: 1px solid #ffffff;
+    padding-bottom: 5px;
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.left p,
+.left li {
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+.left ul {
+    padding-left: 15px;
+}
+
+/* COLUNA DIREITA */
+.right {
+    width: 70%;
+    display: table-cell;
+    vertical-align: top;
+    padding: 30px;
+    color: #333;
+}
+
+.name {
+    font-size: 32px;
+    font-weight: bold;
+    color: #555;
+}
+
+.surname {
+    font-size: 18px;
+    color: #0b3a4a;
+    margin-bottom: 30px;
+}
+
+.section-title {
+    font-size: 16px;
+    color: #0b3a4a;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.job {
+    margin-top: 15px;
+}
+
+.job-title {
+    font-weight: bold;
+}
+
+.job-date {
+    float: right;
+    font-size: 12px;
+    color: #666;
+}
+
+.clear {
+    clear: both;
+}
+
+.right ul {
+    margin-top: 5px;
+}
+
+.right li {
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* REFERÊNCIAS */
+.reference {
+    display: table;
+    width: 100%;
+    margin-top: 15px;
+}
+
+.ref {
+    display: table-cell;
+    width: 33%;
+    font-size: 12px;
+}
+
+
+/* Tabela */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+}
+
+th {
+    background-color: darkblue;
+    color: white;
+}
+
+/* Rodapé */
+.rodape {
+    text-align: center;
+    margin-top: 20px;
+    font-style: italic;
+}
